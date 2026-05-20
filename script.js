@@ -1,37 +1,8 @@
-/*
- * ============================================================
- *  STUDY BUDDY — script.js
- *  A full JavaScript project demonstrating:
- *
- *  Lectures 1–4  : ES6+ syntax, let/const/var, primitive types
- *  Lectures 5–8  : Operators, control flow, loops, console methods,
- *                  reference types (arrays & objects)
- *  Lectures 9–12 : Functions, arguments, scope, recursion,
- *                  call-by-value vs call-by-reference
- *  Lectures 13–16: Function declarations vs expressions, arrow
- *                  functions, closures, block/function scope
- *  Lectures 17–18: Higher-order functions: map, filter, reduce, sort
- *  Lectures 19–22: Destructuring, deep/shallow copy, JSON
- *  Lectures 23–26: DOM manipulation, selectors, creating nodes
- *  Lectures 27–30: Event handling, bubbling, delegation, validation
- *  Lectures 31–34: BOM – window, localStorage, timers, location
- *  Lectures 35–40: Async JS – callbacks, Promises, event loop
- * ============================================================
- */
+
 
 'use strict'; // Enables strict mode — good practice (Lec 1)
 
-/* ─────────────────────────────────────────────
-   LECTURE 1–4 · ES6+ Syntax & Data Types
-   ─────────────────────────────────────────────
-   const  = block-scoped, cannot be reassigned
-   let    = block-scoped, can be reassigned
-   var    = function-scoped (avoid in modern JS)
 
-   Primitive types: String, Number, Boolean,
-   null, undefined, Symbol, BigInt
-   Reference types: Array, Object (below)
-───────────────────────────────────────────── */
 
 // Primitive type examples
 const APP_NAME   = 'Study Buddy';          // String
@@ -41,6 +12,7 @@ const EMPTY_VAL  = null;                   // null (intentional absence)
 let   notSet;                              // undefined (not yet assigned)
 const APP_ID     = Symbol('studyBuddy');   // Symbol (unique identifier)
 const BIG_NUM    = 9007199254740993n;      // BigInt (arbitrarily large integer)
+
 
 console.log(`${APP_NAME} v${VERSION} loaded`);      // console.log (Lec 8)
 console.table({ isDarkMode, EMPTY_VAL, notSet });    // console.table (Lec 8)
